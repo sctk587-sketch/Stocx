@@ -1,0 +1,63 @@
+/* ====== Dashboard color stat row ====== */
+.stat-row{
+  display:flex;
+  gap:.75rem;
+  flex-wrap:wrap;
+}
+
+.mini-qty-tile{
+  flex: 1 1 140px;
+  min-width: 140px;
+  background:#ffffff;
+  border:1px solid #e5e7eb;
+  border-radius:12px;
+  padding:.7rem .9rem;
+  box-shadow: var(--shadow-sm);
+}
+
+.mini-qty-title{
+  font-size:.85rem;
+  color:#334155;            /* slate-700 */
+  display:flex;
+  align-items:center;
+  gap:.4rem;
+}
+
+.mini-qty-number{
+  font-size:1.25rem;        /* ~20px */
+  font-weight:800;
+  margin-top:.25rem;
+  line-height:1;
+}
+
+/* --- สีตามชนิด (ยึดตัวแปร --blue/--orange/--green/--purple/--pink) --- */
+.mini-qty--blue{
+  background: rgba(13,110,253,.06);
+  border-color: rgba(13,110,253,.28);
+}
+.mini-qty--orange{
+  background: rgba(253,126,20,.06);
+  border-color: rgba(253,126,20,.28);
+}
+.mini-qty--green{
+  background: rgba(40,167,69,.06);
+  border-color: rgba(40,167,69,.28);
+}
+.mini-qty--purple{
+  background: rgba(111,66,193,.06);
+  border-color: rgba(111,66,193,.28);
+}
+.mini-qty--pink{
+  background: rgba(232,62,140,.06);
+  border-color: rgba(232,62,140,.28);
+}
+/* ชิปสีเล็ก ๆ ใช้ในตาราง/ปุ่ม */
+.color-chip{
+  display:inline-flex; align-items:center; gap:.5rem;
+  padding:.25rem .6rem; border-radius:999px;
+  background:#f8fafc; border:1px solid #e5e7eb; font-weight:600;
+}
+.color-dot{
+  width:14px; height:14px; border-radius:50%;
+  box-shadow:0 0 0 2px #fff; display:inline-block;
+}
